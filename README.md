@@ -1,5 +1,3 @@
-
-
 <div align="center">
   <img src="https://github.com/user-attachments/assets/f9729f43-485a-44d4-b85d-f93dc5c09988" alt="image" height="180"/>
 </div>
@@ -9,11 +7,11 @@
 
 ## Project
 
-[![GitHub stars](https://img.shields.io/github/stars/alan345/Fullstack-SaaS-Boilerplate?style=for-the-badge)](https://github.com/alan345/Fullstack-SaaS-Boilerplate/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/alan345/Fullstack-SaaS-Boilerplate?style=for-the-badge)](https://github.com/alan345/Fullstack-SaaS-Boilerplate/network)
-[![GitHub license](https://img.shields.io/github/license/alan345/Fullstack-SaaS-Boilerplate?style=for-the-badge)](https://github.com/alan345/Fullstack-SaaS-Boilerplate/blob/master/LICENSE)
-[![GitHub issues](https://img.shields.io/github/issues/alan345/Fullstack-SaaS-Boilerplate?style=for-the-badge)](https://github.com/alan345/Fullstack-SaaS-Boilerplate/issues)
-[![GitHub issues](https://img.shields.io/badge/Sponsor-me!-blue?style=for-the-badge)](https://github.com/sponsors/alan345)
+[![GitHub stars](https://img.shields.io/github/stars/jeremiasaguero0322/Fullstack-SaaS-Boilerplate?style=for-the-badge)](https://github.com/jeremiasaguero0322/Fullstack-SaaS-Boilerplate/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/jeremiasaguero0322/Fullstack-SaaS-Boilerplate?style=for-the-badge)](https://github.com/jeremiasaguero0322/Fullstack-SaaS-Boilerplate/network)
+[![GitHub license](https://img.shields.io/github/license/jeremiasaguero0322/Fullstack-SaaS-Boilerplate?style=for-the-badge)](https://github.com/jeremiasaguero0322/Fullstack-SaaS-Boilerplate/blob/master/LICENSE)
+[![GitHub issues](https://img.shields.io/github/issues/jeremiasaguero0322/Fullstack-SaaS-Boilerplate?style=for-the-badge)](https://github.com/jeremiasaguero0322/Fullstack-SaaS-Boilerplate/issues)
+[![GitHub issues](https://img.shields.io/badge/Sponsor-me!-blue?style=for-the-badge)](https://github.com/sponsors/jeremiasaguero0322)
 
 ## Demo
 
@@ -27,10 +25,7 @@
 
 ## Preview
 
-
 [fsb-chat.webm](https://github.com/user-attachments/assets/3238e01d-4463-4d46-b99f-29b14015dd3f)
-
-
 
 ## Main Stack
 
@@ -48,7 +43,7 @@
 | Technology                                               | Description                                                   | Stars                                                                                                                                                                        |
 | -------------------------------------------------------- | ------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | <a href="https://better-auth.com">Better Auth</a>        | Authentication library for Node.js                            | <a href="https://github.com/better-auth/better-auth"><img src="https://img.shields.io/github/stars/better-auth/better-auth?style=flat-square" alt="GitHub Repo stars" /></a> |
-| <a href="https://platform.openai.com">OpenAI</a>         | API for GPT models, embeddings, and more                      | <a href="https://github.com/openai/openai-node"><img src="https://img.shields.io/github/stars/openai/openai-node?style=flat-square" alt="GitHub Repo stars" /></a>       |
+| <a href="https://platform.openai.com">OpenAI</a>         | API for GPT models, embeddings, and more                      | <a href="https://github.com/openai/openai-node"><img src="https://img.shields.io/github/stars/openai/openai-node?style=flat-square" alt="GitHub Repo stars" /></a>           |
 | <a href="https://phosphoricons.com">Phosphor Icons</a>   | Beautifully simple & consistent icons                         | <a href="https://github.com/phosphor-icons/homepage"><img src="https://img.shields.io/github/stars/phosphor-icons/homepage?style=flat-square" alt="GitHub Repo stars" /></a> |
 | <a href="https://pnpm.io/workspaces">pnpm Workspaces</a> | Fast, disk space efficient package manager for monorepos      | <a href="https://github.com/pnpm/pnpm"><img src="https://img.shields.io/github/stars/pnpm/pnpm?style=flat-square" alt="GitHub Repo stars" /></a>                             |
 | <a href="https://playwright.dev">Playwright</a>          | Test your web apps headlessly with a single API               | <a href="https://github.com/microsoft/playwright"><img src="https://img.shields.io/github/stars/microsoft/playwright?style=flat-square" alt="GitHub Repo stars" /></a>       |
@@ -59,7 +54,7 @@
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=alan345/AI-Fullstack-SaaS-Boilerplate&type=Date)](https://www.star-history.com/#alan345/Fullstack-SaaS-Boilerplate&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=jeremiasaguero0322/AI-Fullstack-SaaS-Boilerplate&type=Date)](https://www.star-history.com/#jeremiasaguero0322/Fullstack-SaaS-Boilerplate&Date)
 
 ## Features
 
@@ -71,7 +66,7 @@
 ## Installation
 
 - Install [pnpm](https://pnpm.io/installation) if you haven't already: `npm install -g pnpm`
-- Rename the `example.env` files to `.env` with your own credentials: [server](https://github.com/alan345/Fullstack-SaaS-Boilerplate/blob/main/example.env), [client](https://github.com/alan345/Fullstack-SaaS-Boilerplate/blob/main/client/example.env)
+- Rename the `example.env` files to `.env` with your own credentials: [server](https://github.com/jeremiasaguero0322/Fullstack-SaaS-Boilerplate/blob/main/example.env), [client](https://github.com/jeremiasaguero0322/Fullstack-SaaS-Boilerplate/blob/main/client/example.env)
 - Make sure Postgres is running and create a new database called `fsb`
 
 ```bash
@@ -107,7 +102,6 @@ pnpm run start
 [Impersonate User](https://github.com/user-attachments/assets/4b12f604-a31b-46a4-9930-0cebb17f2525)
 
 [Login - Signup](https://github.com/user-attachments/assets/73d90df0-cb43-4cf2-a4cf-6584a9e6a0a4)
-
 
 <img width="1556" alt="image" src="https://github.com/user-attachments/assets/1b3db78d-4b34-4401-b8e3-89dc85e990a9" />
 <img width="1556" alt="image" src="https://github.com/user-attachments/assets/5eedf90f-18a8-4687-b8fb-bd4cc5d0dbeb" />
@@ -148,7 +142,7 @@ This project is free and open source. If you found it useful, consider giving it
 I'm always open to feedback, so feel free to share suggestions to improve the stack.
 You’re also welcome to contribute by opening a pull request 🚀.
 
-[![GitHub issues](https://img.shields.io/badge/Sponsor-me!-blue?style=for-the-badge)](https://github.com/sponsors/alan345)
+[![GitHub issues](https://img.shields.io/badge/Sponsor-me!-blue?style=for-the-badge)](https://github.com/sponsors/jeremiasaguero0322)
 
 <div align="center">
   <img src="https://github.com/user-attachments/assets/60297acc-81a1-46af-93ec-d281be20757b" alt="image" height="260"/>
