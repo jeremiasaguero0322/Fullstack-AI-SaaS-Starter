@@ -7,16 +7,16 @@
 
 ## Project
 
-[![GitHub stars](https://img.shields.io/github/stars/jeremiasaguero0322/Fullstack-SaaS-Boilerplate?style=for-the-badge)](https://github.com/jeremiasaguero0322/Fullstack-SaaS-Boilerplate/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/jeremiasaguero0322/Fullstack-SaaS-Boilerplate?style=for-the-badge)](https://github.com/jeremiasaguero0322/Fullstack-SaaS-Boilerplate/network)
-[![GitHub license](https://img.shields.io/github/license/jeremiasaguero0322/Fullstack-SaaS-Boilerplate?style=for-the-badge)](https://github.com/jeremiasaguero0322/Fullstack-SaaS-Boilerplate/blob/master/LICENSE)
-[![GitHub issues](https://img.shields.io/github/issues/jeremiasaguero0322/Fullstack-SaaS-Boilerplate?style=for-the-badge)](https://github.com/jeremiasaguero0322/Fullstack-SaaS-Boilerplate/issues)
+[![GitHub stars](https://img.shields.io/github/stars/jeremiasaguero0322/Fullstack-AI-SaaS-Starter?style=for-the-badge)](https://github.com/jeremiasaguero0322/Fullstack-AI-SaaS-Starter/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/jeremiasaguero0322/Fullstack-AI-SaaS-Starter?style=for-the-badge)](https://github.com/jeremiasaguero0322/Fullstack-AI-SaaS-Starter/network)
+[![GitHub license](https://img.shields.io/github/license/jeremiasaguero0322/Fullstack-AI-SaaS-Starter?style=for-the-badge)](https://github.com/jeremiasaguero0322/Fullstack-AI-SaaS-Starter/blob/master/LICENSE)
+[![GitHub issues](https://img.shields.io/github/issues/jeremiasaguero0322/Fullstack-AI-SaaS-Starter?style=for-the-badge)](https://github.com/jeremiasaguero0322/Fullstack-AI-SaaS-Starter/issues)
 [![GitHub issues](https://img.shields.io/badge/Sponsor-me!-blue?style=for-the-badge)](https://github.com/sponsors/jeremiasaguero0322)
 
 ## Demo
 
 <a href="https://fsb-client.onrender.com">
-  <img width="200" alt="Demo Fullstack-SaaS-Boilerplate" src="https://github.com/user-attachments/assets/e7341328-dd7b-463a-b822-a491ef81369c">
+  <img width="200" alt="Demo Fullstack-AI-SaaS-Starter" src="https://github.com/user-attachments/assets/e7341328-dd7b-463a-b822-a491ef81369c">
 </a>
 
 <sub>Hosted by [render.com](http://render.com/) for free</sub>
@@ -54,7 +54,7 @@
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=jeremiasaguero0322/AI-Fullstack-SaaS-Boilerplate&type=Date)](https://www.star-history.com/#jeremiasaguero0322/Fullstack-SaaS-Boilerplate&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=jeremiasaguero0322/Fullstack-AI-SaaS-Starter&type=Date)](https://www.star-history.com/#jeremiasaguero0322/Fullstack-AI-SaaS-Starter&Date)
 
 ## Features
 
@@ -66,7 +66,7 @@
 ## Installation
 
 - Install [pnpm](https://pnpm.io/installation) if you haven't already: `npm install -g pnpm`
-- Rename the `example.env` files to `.env` with your own credentials: [server](https://github.com/jeremiasaguero0322/Fullstack-SaaS-Boilerplate/blob/main/example.env), [client](https://github.com/jeremiasaguero0322/Fullstack-SaaS-Boilerplate/blob/main/client/example.env)
+- Rename the `example.env` files to `.env` with your own credentials: [server](https://github.com/jeremiasaguero0322/Fullstack-AI-SaaS-Starter/blob/main/example.env), [client](https://github.com/jeremiasaguero0322/Fullstack-AI-SaaS-Starter/blob/main/client/example.env)
 - Make sure Postgres is running and create a new database called `fsb`
 
 ```bash

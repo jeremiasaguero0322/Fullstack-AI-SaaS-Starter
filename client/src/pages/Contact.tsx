@@ -13,19 +13,19 @@ const Contact = () => {
 
         <p className="text-md text-center mb-4">
           You can reach me at{" "}
-          <a href="https://github.com/jeremiasaguero0322/Fullstack-SaaS-Boilerplate/issues" className="link">
+          <a href="https://github.com/jeremiasaguero0322/Fullstack-AI-SaaS-Starter/issues" className="link">
             this magical link
           </a>
         </p>
         <p className=" text-gray-600 text-center">Also, please add a star! It helps!</p>
         <a
-          href="https://github.com/jeremiasaguero0322/Fullstack-SaaS-Boilerplate/stargazers"
+          href="https://github.com/jeremiasaguero0322/Fullstack-AI-SaaS-Starter/stargazers"
           className="mt-6"
           target="_blank"
           rel="noopener noreferrer"
         >
           <img
-            src="https://img.shields.io/github/stars/jeremiasaguero0322/Fullstack-SaaS-Boilerplate?style=for-the-badge"
+            src="https://img.shields.io/github/stars/jeremiasaguero0322/Fullstack-AI-SaaS-Starter?style=for-the-badge"
             alt="GitHub"
           />
         </a>

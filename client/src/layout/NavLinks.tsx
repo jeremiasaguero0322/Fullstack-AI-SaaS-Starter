@@ -114,7 +114,7 @@ const NavLinks = (props: Props) => {
         </NavLink>
         <NavLink
           onClick={props.onClick}
-          to="https://github.com/jeremiasaguero0322/Fullstack-SaaS-Boilerplate"
+          to="https://github.com/jeremiasaguero0322/Fullstack-AI-SaaS-Starter"
           className={({ isActive }) =>
             `block py-2.5 px-4 rounded-sm transition ${
               isActive ? "bg-gray-200 dark:bg-gray-700" : "hover:bg-gray-100 dark:hover:bg-gray-900"
